@@ -1,19 +1,20 @@
 {
-  "timestamp": "2026-12-02T19:38:29.053058",
+  "timestamp": "2026-12-03T23:12:54.561766",
   "stats": {
     "total_scanned": 100,
     "after_min_stars": 100,
-    "after_relevance_filter": 5,
-    "after_score_filter": 12,
+    "after_relevance_filter": 6,
+    "after_score_filter": 13,
     "min_score_threshold": 0.0
   },
   "categories": {
-    "AI Diagnostics": 10,
+    "AI Diagnostics": 11,
     "Genomics & Precision Medicine": 4,
+    "Imaging & Radiology": 1,
     "EHR & Clinical Systems": 2,
     "NLP & Clinical Text": 2,
     "Robotics & Surgical Systems": 1
   },
   "uncategorized_count": 1,
-  "total_in_output": 12
+  "total_in_output": 13
 }
