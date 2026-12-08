@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:41:29.751427",
+  "timestamp": "2026-12-08T09:24:59.580970",
   "stats": {
     "total_scanned": 100,
     "after_min_stars": 100,
@@ -10,7 +10,8 @@
   "categories": {
     "AI Diagnostics": 9,
     "Genomics & Precision Medicine": 4,
-    "EHR & Clinical Systems": 2,
+    "EHR & Clinical Systems": 3,
+    "FHIR & Interoperability": 1,
     "NLP & Clinical Text": 2,
     "Robotics & Surgical Systems": 1
   },
