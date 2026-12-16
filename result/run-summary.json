@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T17:57:52.053122",
+  "timestamp": "2026-12-16T10:51:08.772633",
   "stats": {
     "total_scanned": 100,
     "after_min_stars": 100,
@@ -13,12 +13,12 @@
     "NLP & Clinical Text": 7,
     "Privacy & Synthetic Data": 1,
     "Digital Twins & Simulation": 1,
-    "EHR & Clinical Systems": 5,
-    "FHIR & Interoperability": 2,
-    "Data Platforms & ETL": 1,
-    "Edge & Mobile Health AI": 1,
-    "Wearables & Remote Monitoring": 1,
     "Imaging & Radiology": 1,
+    "Edge & Mobile Health AI": 1,
+    "FHIR & Interoperability": 2,
+    "EHR & Clinical Systems": 5,
+    "Data Platforms & ETL": 1,
+    "Wearables & Remote Monitoring": 1,
     "Robotics & Surgical Systems": 2
   },
   "uncategorized_count": 1,
