@@ -1,22 +1,25 @@
 {
-  "timestamp": "2026-12-25T04:10:08.740118",
+  "timestamp": "2026-12-26T04:08:21.566044",
   "stats": {
     "total_scanned": 100,
     "after_min_stars": 100,
-    "after_relevance_filter": 5,
-    "after_score_filter": 12,
+    "after_relevance_filter": 7,
+    "after_score_filter": 14,
     "min_score_threshold": 0.0
   },
   "categories": {
     "Genomics & Precision Medicine": 2,
-    "AI Diagnostics": 10,
+    "AI Diagnostics": 11,
+    "FHIR & Interoperability": 1,
+    "EHR & Clinical Systems": 3,
     "Wearables & Remote Monitoring": 1,
     "NLP & Clinical Text": 4,
+    "Data Platforms & ETL": 1,
     "Imaging & Radiology": 1,
-    "FHIR & Interoperability": 2,
-    "EHR & Clinical Systems": 3,
+    "Privacy & Synthetic Data": 1,
+    "Digital Twins & Simulation": 1,
     "Robotics & Surgical Systems": 1
   },
   "uncategorized_count": 1,
-  "total_in_output": 12
+  "total_in_output": 14
 }
